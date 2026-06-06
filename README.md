@@ -1,4 +1,4 @@
-# Edge Translation
+# IndicVision
 
 An offline Android app that translates text in images from five Indian languages into English — entirely on-device with no internet connection.
 

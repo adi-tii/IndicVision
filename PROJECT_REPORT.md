@@ -1,4 +1,4 @@
-# Edge Translation — Project Report
+# IndicVision — Project Report
 **Course:** Embedded Intelligent Systems (EIS)  
 **Project Title:** Offline Edge-Based Multilingual Image Translation System for Android  
 **Date:** June 2026  
@@ -55,7 +55,7 @@
 
 ### What This Project Does
 
-**Edge Translation** is a fully offline Android application that translates text in images from five Indian languages — **Hindi, Marathi, Bengali, Kannada, Tamil** — into **English**. The entire inference pipeline runs on the mobile device with zero cloud dependency or internet connection.
+**IndicVision** is a fully offline Android application that translates text in images from five Indian languages — **Hindi, Marathi, Bengali, Kannada, Tamil** — into **English**. The entire inference pipeline runs on the mobile device with zero cloud dependency or internet connection.
 
 ### Core Pipeline (one-line summary)
 
@@ -1395,4 +1395,4 @@ If the first token is wrong, greedy degrades more than beam search. But the n-gr
 
 ---
 
-*Report covers all 50 Kotlin source files, 8 ONNX models, 18 asset files, and complete implementation details of the EIS Edge Translation project.*
+*Report covers all 50 Kotlin source files, 8 ONNX models, 18 asset files, and complete implementation details of the EIS IndicVision project.*

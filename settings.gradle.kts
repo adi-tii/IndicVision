@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Edge_translation"
+rootProject.name = "IndicVision"
 include(":app")

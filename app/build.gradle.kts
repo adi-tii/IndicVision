@@ -12,7 +12,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.edge_translation"
+        applicationId = "com.example.indicvision"
         minSdk = 29
         targetSdk = 36
         versionCode = 1
