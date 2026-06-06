@@ -1,7 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(\\(Get-ChildItem \"D:\\\\EIS_project\\\\app\\\\src\\\\main\\\\assets\" -Recurse -File | Measure-Object -Property Length -Sum\\).Sum / 1MB)"
-    ]
-  }
-}
