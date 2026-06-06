@@ -1,0 +1,27 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ONNX model files (~640 MB total — not tracked in git)
+# See README.md for download and export instructions
+*.onnx
+*.pth
+
+# Tokenizer binary models (large — see README for source)
+app/src/main/assets/models/translation/tokenizer/model.SRC
+app/src/main/assets/models/translation/tokenizer/model.TGT
+
+# Kotlin daemon sessions
+.kotlin/

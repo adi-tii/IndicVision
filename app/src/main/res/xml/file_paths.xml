@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Internal files dir: used for camera captures written before crop -->
+    <files-path name="camera_captures" path="camera/" />
+</paths>
